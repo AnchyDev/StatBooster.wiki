@@ -1,12 +1,11 @@
-### Enchant Template Table
-#### Id
+###Id
 The `Id` column is the enchantment id. You can find enchantment ids by visiting https://wotlkdb.com/?enchantments and selecting an enchant. Your id is visible in the url.
 
 Example: https://wotlkdb.com/?enchantment=74 - Id = 74.
-#### iLvlMin/Max
+### iLvlMin/Max
 The `iLvlMin` & `iLvlMax` columns are for stating the itemlevel range that your enchant can be applied onto. Both of these column values are inclusive.
 
-#### RoleMask
+### RoleMask
 When adding an entry to the enchant template table you have to provide a value to the `RoleMask` column to appropriately assign enchants to items when analyzed.
 To create your RoleMask you need to create a sum of all the roles that are able to use the enchant.
 The values for each role are:
@@ -21,7 +20,7 @@ Example: `Tank + Phys + Hybrid = 7` `Hybrid + Spell = 12`
 
 To have all of the roles use the enchant, set the `RoleMask` to `0`.
 
-#### ClassMask
+### ClassMask
 Like RoleMask you have to create a sum of all of the item classes able to use the enchant.
 
 - **All**: 0
@@ -30,7 +29,7 @@ Like RoleMask you have to create a sum of all of the item classes able to use th
 
 To have all of the classes use the enchant, set the `ClassMask` to `0`.
 
-#### SubClassMask
+### SubClassMask
 Same as above. However you must use the correct ClassMask in conjunction with the SubClassMask or you may experience issues.
 
 
