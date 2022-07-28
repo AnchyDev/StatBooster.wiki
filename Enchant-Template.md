@@ -1,4 +1,4 @@
-###Id
+### Id
 The `Id` column is the enchantment id. You can find enchantment ids by visiting https://wotlkdb.com/?enchantments and selecting an enchant. Your id is visible in the url.
 
 Example: https://wotlkdb.com/?enchantment=74 - Id = 74.
