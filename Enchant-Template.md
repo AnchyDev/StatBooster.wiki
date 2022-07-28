@@ -59,3 +59,6 @@ Same as above. However you must use the correct ClassMask in conjunction with th
 | FISHING POLE = 1048576 | - |
 
 Again to mark the item to use all subclasses, set the `SubClassMask` to `0`.
+
+### Decription & Note
+These are both optional columns that just help with reading/tracking enchants.
