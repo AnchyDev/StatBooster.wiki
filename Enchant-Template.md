@@ -59,7 +59,7 @@ Same as above. However you must use the correct ClassMask in conjunction with th
 Again to mark the item to use all subclasses, set the `SubClassMask` to `0`.
 
 ### ItemTypeMask
-Same as above.
+Same as above, 0 means all.
 
 | Bit Mask | Equipment Type                                             |
 |----------|------------------------------------------------------------|
