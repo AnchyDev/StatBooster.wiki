@@ -32,8 +32,6 @@ To have all of the classes use the enchant, set the `ClassMask` to `0`.
 ### SubClassMask
 Same as above. However you must use the correct ClassMask in conjunction with the SubClassMask or you may experience issues.
 
-
-
 | Weapon  | Armor |
 | ------------ | ------------|
 | AXE = 1 | MISC = 1 |
@@ -59,6 +57,42 @@ Same as above. However you must use the correct ClassMask in conjunction with th
 | FISHING POLE = 1048576 | - |
 
 Again to mark the item to use all subclasses, set the `SubClassMask` to `0`.
+
+### ItemTypeMask
+Same as above.
+
+| Bit Mask | Equipment Type                                             |
+|----------|------------------------------------------------------------|
+| 1        | Non equipable                                              |
+| 2        | Head                                                       |
+| 4        | Neck                                                       |
+| 8        | Shoulder                                                   |
+| 16       | Shirt                                                      |
+| 32       | Chest (see also Robe = 20)                                 |
+| 64       | Waist                                                      |
+| 128      | Legs                                                       |
+| 256      | Feet                                                       |
+| 512      | Wrists                                                     |
+| 1024     | Hands                                                      |
+| 2048     | Finger                                                     |
+| 4096     | Trinket                                                    |
+| 8192     | One-Hand (not to confuse with Off-Hand = 22)               |
+| 16384    | Shield (class = armor, not weapon even if in weapon slot) |
+| 32768    | Ranged (Bows) (see also Ranged right = 26)                 |
+| 65536    | Back                                                       |
+| 131072   | Two-Hand                                                   |
+| 262144   | Bag                                                        |
+| 524288   | Tabard                                                     |
+| 1048576  | Robe (see also Chest = 5)                                  |
+| 2097152  | Main hand                                                  |
+| 4194304  | Off Hand weapons (see also One-Hand = 13)                 |
+| 8388608  | Held in Off-Hand (tome, cane, flowers, torches, orbs etc... See also  Off-Hand = 22) (class = armor, not weapon even if in weapon slot) |
+| 16777216 | Ammo                                                       |
+| 33554432 | Thrown                                                     |
+| 67108864 | Ranged right (Wands, Guns) (see also Ranged = 15)          |
+| 134217728| Quiver                                                     |
+| 268435456| Relic (class = armor, not weapon even if in weapon slot)   |
+
 
 ### Decription & Note
 These are both optional columns that just help with reading/tracking enchants.
